@@ -1,0 +1,121 @@
+{
+  "appName": "रक्षा360",
+  "tagline": "स्मार्ट सिटी आपदा प्रतिक्रिया प्रणाली",
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "map": "लाइव मैप",
+    "simulation": "सिमुलेशन",
+    "dss": "निर्णय समर्थन",
+    "evacuation": "निकासी",
+    "ambulance": "एम्बुलेंस ट्रैकिंग",
+    "analytics": "विश्लेषण",
+    "settings": "सेटिंग्स"
+  },
+  "dashboard": {
+    "title": "आपातकालीन संचालन केंद्र",
+    "activeAlerts": "सक्रिय चेतावनियाँ",
+    "ambulancesDeployed": "तैनात एम्बुलेंस",
+    "peopleEvacuated": "निकाले गए लोग",
+    "responseTime": "औसत प्रतिक्रिया समय",
+    "liveAlerts": "लाइव आपातकालीन चेतावनियाँ",
+    "weatherConditions": "मौसम की स्थिति",
+    "temperature": "तापमान",
+    "humidity": "आर्द्रता",
+    "windSpeed": "हवा की गति",
+    "precipitation": "वर्षा",
+    "quickActions": "त्वरित कार्य",
+    "deployAmbulance": "एम्बुलेंस तैनात करें",
+    "initiateEvacuation": "निकासी शुरू करें",
+    "sendAlert": "अलर्ट भेजें",
+    "viewMap": "मानचित्र देखें"
+  },
+  "map": {
+    "title": "लाइव आपदा मानचित्र",
+    "layers": "मानचित्र परतें",
+    "heatmap": "जोखिम हीटमैप",
+    "ambulances": "एम्बुलेंस",
+    "evacuationZones": "निकासी क्षेत्र",
+    "hospitals": "अस्पताल",
+    "fireStations": "फायर स्टेशन",
+    "policeStations": "पुलिस स्टेशन",
+    "simulate": "सिमुलेशन चलाएं",
+    "zoomIn": "ज़ूम इन",
+    "zoomOut": "ज़ूम आउट"
+  },
+  "dss": {
+    "title": "AI निर्णय समर्थन प्रणाली",
+    "subtitle": "Gemini AI द्वारा संचालित",
+    "placeholder": "आपदा प्रतिक्रिया सिफारिशों के लिए पूछें...",
+    "send": "भेजें",
+    "suggestions": "त्वरित सुझाव",
+    "suggestion1": "इष्टतम निकासी मार्ग?",
+    "suggestion2": "संसाधन आवंटन रणनीति?",
+    "suggestion3": "बाढ़ क्षेत्रों के लिए जोखिम मूल्यांकन?"
+  },
+  "evacuation": {
+    "title": "निकासी प्रबंधन",
+    "activeRoutes": "सक्रिय निकासी मार्ग",
+    "shelters": "आपातकालीन आश्रय",
+    "capacity": "क्षमता",
+    "occupied": "व्यस्त",
+    "status": "स्थिति",
+    "createRoute": "मार्ग बनाएं",
+    "viewDetails": "विवरण देखें"
+  },
+  "ambulance": {
+    "title": "एम्बुलेंस फ्लीट ट्रैकिंग",
+    "totalFleet": "कुल बेड़ा",
+    "active": "सक्रिय",
+    "available": "उपलब्ध",
+    "maintenance": "रखरखाव",
+    "dispatch": "भेजें",
+    "location": "स्थान",
+    "eta": "पहुँचने का समय",
+    "patientStatus": "रोगी की स्थिति"
+  },
+  "analytics": {
+    "title": "विश्लेषण डैशबोर्ड",
+    "responseTime": "प्रतिक्रिया समय रुझान",
+    "incidents": "घटना वितरण",
+    "resources": "संसाधन उपयोग",
+    "forecast": "7-दिन का पूर्वानुमान",
+    "export": "रिपोर्ट निर्यात करें"
+  },
+  "settings": {
+    "title": "सिस्टम सेटिंग्स",
+    "language": "भाषा",
+    "theme": "थीम",
+    "light": "लाइट",
+    "dark": "डार्क",
+    "notifications": "सूचनाएं",
+    "enableAlerts": "आपातकालीन अलर्ट सक्षम करें",
+    "enableSound": "ध्वनि सक्षम करें",
+    "apiConfig": "API कॉन्फ़िगरेशन",
+    "geminiKey": "Gemini API कुंजी",
+    "weatherKey": "मौसम API कुंजी",
+    "mapKey": "मानचित्र API कुंजी",
+    "save": "सेटिंग्स सहेजें"
+  },
+  "alerts": {
+    "flood": "बाढ़ चेतावनी",
+    "fire": "आग आपातकाल",
+    "earthquake": "भूकंप चेतावनी",
+    "cyclone": "चक्रवात चेतावनी",
+    "critical": "गंभीर",
+    "high": "उच्च",
+    "medium": "मध्यम",
+    "low": "निम्न"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "एक त्रुटि हुई",
+    "retry": "पुनः प्रयास करें",
+    "close": "बंद करें",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "success": "सफलता",
+    "mins": "मिनट",
+    "km": "कि.मी.",
+    "people": "लोग"
+  }
+}

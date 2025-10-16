@@ -1,0 +1,121 @@
+{
+  "appName": "ਰਕਸ਼ਾ360",
+  "tagline": "ਸਮਾਰਟ ਸਿਟੀ ਆਫ਼ਤ ਪ੍ਰਤੀਕਿਰਿਆ ਪ੍ਰਣਾਲੀ",
+  "nav": {
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+    "map": "ਲਾਈਵ ਨਕਸ਼ਾ",
+    "simulation": "ਸਿਮੂਲੇਸ਼ਨ",
+    "dss": "ਫੈਸਲਾ ਸਹਾਇਤਾ",
+    "evacuation": "ਬਾਹਰ ਕੱਢਣਾ",
+    "ambulance": "ਐਂਬੂਲੈਂਸ ਟਰੈਕਿੰਗ",
+    "analytics": "ਵਿਸ਼ਲੇਸ਼ਣ",
+    "settings": "ਸੈਟਿੰਗਾਂ"
+  },
+  "dashboard": {
+    "title": "ਐਮਰਜੈਂਸੀ ਓਪਰੇਸ਼ਨ ਸੈਂਟਰ",
+    "activeAlerts": "ਸਰਗਰਮ ਚੇਤਾਵਨੀਆਂ",
+    "ambulancesDeployed": "ਤੈਨਾਤ ਐਂਬੂਲੈਂਸਾਂ",
+    "peopleEvacuated": "ਬਾਹਰ ਕੱਢੇ ਗਏ ਲੋਕ",
+    "responseTime": "ਔਸਤ ਜਵਾਬੀ ਸਮਾਂ",
+    "liveAlerts": "ਲਾਈਵ ਐਮਰਜੈਂਸੀ ਚੇਤਾਵਨੀਆਂ",
+    "weatherConditions": "ਮੌਸਮ ਦੀਆਂ ਸਥਿਤੀਆਂ",
+    "temperature": "ਤਾਪਮਾਨ",
+    "humidity": "ਨਮੀ",
+    "windSpeed": "ਹਵਾ ਦੀ ਗਤੀ",
+    "precipitation": "ਬਾਰਿਸ਼",
+    "quickActions": "ਤੇਜ਼ ਕਾਰਵਾਈਆਂ",
+    "deployAmbulance": "ਐਂਬੂਲੈਂਸ ਤੈਨਾਤ ਕਰੋ",
+    "initiateEvacuation": "ਬਾਹਰ ਕੱਢਣਾ ਸ਼ੁਰੂ ਕਰੋ",
+    "sendAlert": "ਚੇਤਾਵਨੀ ਭੇਜੋ",
+    "viewMap": "ਨਕਸ਼ਾ ਦੇਖੋ"
+  },
+  "map": {
+    "title": "ਲਾਈਵ ਆਫ਼ਤ ਨਕਸ਼ਾ",
+    "layers": "ਨਕਸ਼ੇ ਦੀਆਂ ਪਰਤਾਂ",
+    "heatmap": "ਜੋਖਮ ਹੀਟਮੈਪ",
+    "ambulances": "ਐਂਬੂਲੈਂਸਾਂ",
+    "evacuationZones": "ਬਾਹਰ ਕੱਢਣ ਦੇ ਖੇਤਰ",
+    "hospitals": "ਹਸਪਤਾਲ",
+    "fireStations": "ਫਾਇਰ ਸਟੇਸ਼ਨ",
+    "policeStations": "ਪੁਲਿਸ ਸਟੇਸ਼ਨ",
+    "simulate": "ਸਿਮੂਲੇਸ਼ਨ ਚਲਾਓ",
+    "zoomIn": "ਜ਼ੂਮ ਇਨ",
+    "zoomOut": "ਜ਼ੂਮ ਆਊਟ"
+  },
+  "dss": {
+    "title": "AI ਫੈਸਲਾ ਸਹਾਇਤਾ ਪ੍ਰਣਾਲੀ",
+    "subtitle": "Gemini AI ਦੁਆਰਾ ਸੰਚਾਲਿਤ",
+    "placeholder": "ਆਫ਼ਤ ਪ੍ਰਤੀਕਿਰਿਆ ਸਿਫਾਰਸ਼ਾਂ ਲਈ ਪੁੱਛੋ...",
+    "send": "ਭੇਜੋ",
+    "suggestions": "ਤੇਜ਼ ਸੁਝਾਅ",
+    "suggestion1": "ਸਰਵੋਤਮ ਬਾਹਰ ਕੱਢਣ ਦਾ ਰਸਤਾ?",
+    "suggestion2": "ਸਰੋਤ ਵੰਡ ਰਣਨੀਤੀ?",
+    "suggestion3": "ਹੜ੍ਹ ਖੇਤਰਾਂ ਲਈ ਜੋਖਮ ਮੁਲਾਂਕਣ?"
+  },
+  "evacuation": {
+    "title": "ਬਾਹਰ ਕੱਢਣ ਦਾ ਪ੍ਰਬੰਧਨ",
+    "activeRoutes": "ਸਰਗਰਮ ਬਾਹਰ ਕੱਢਣ ਦੇ ਰਸਤੇ",
+    "shelters": "ਐਮਰਜੈਂਸੀ ਆਸਰਾ",
+    "capacity": "ਸਮਰੱਥਾ",
+    "occupied": "ਕਬਜ਼ਾ",
+    "status": "ਸਥਿਤੀ",
+    "createRoute": "ਰਸਤਾ ਬਣਾਓ",
+    "viewDetails": "ਵੇਰਵੇ ਦੇਖੋ"
+  },
+  "ambulance": {
+    "title": "ਐਂਬੂਲੈਂਸ ਫਲੀਟ ਟਰੈਕਿੰਗ",
+    "totalFleet": "ਕੁੱਲ ਫਲੀਟ",
+    "active": "ਸਰਗਰਮ",
+    "available": "ਉਪਲਬਧ",
+    "maintenance": "ਰੱਖ-ਰਖਾਅ",
+    "dispatch": "ਭੇਜੋ",
+    "location": "ਸਥਾਨ",
+    "eta": "ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ",
+    "patientStatus": "ਮਰੀਜ਼ ਦੀ ਸਥਿਤੀ"
+  },
+  "analytics": {
+    "title": "ਵਿਸ਼ਲੇਸ਼ਣ ਡੈਸ਼ਬੋਰਡ",
+    "responseTime": "ਜਵਾਬੀ ਸਮੇਂ ਦੇ ਰੁਝਾਨ",
+    "incidents": "ਘਟਨਾ ਵੰਡ",
+    "resources": "ਸਰੋਤ ਵਰਤੋਂ",
+    "forecast": "7-ਦਿਨ ਦੀ ਭਵਿੱਖਬਾਣੀ",
+    "export": "ਰਿਪੋਰਟ ਨਿਰਯਾਤ ਕਰੋ"
+  },
+  "settings": {
+    "title": "ਸਿਸਟਮ ਸੈਟਿੰਗਾਂ",
+    "language": "ਭਾਸ਼ਾ",
+    "theme": "ਥੀਮ",
+    "light": "ਹਲਕਾ",
+    "dark": "ਗੂੜ੍ਹਾ",
+    "notifications": "ਸੂਚਨਾਵਾਂ",
+    "enableAlerts": "ਐਮਰਜੈਂਸੀ ਚੇਤਾਵਨੀਆਂ ਯੋਗ ਕਰੋ",
+    "enableSound": "ਆਵਾਜ਼ ਯੋਗ ਕਰੋ",
+    "apiConfig": "API ਸੰਰਚਨਾ",
+    "geminiKey": "Gemini API ਕੁੰਜੀ",
+    "weatherKey": "ਮੌਸਮ API ਕੁੰਜੀ",
+    "mapKey": "ਨਕਸ਼ਾ API ਕੁੰਜੀ",
+    "save": "ਸੈਟਿੰਗਾਂ ਸੰਭਾਲੋ"
+  },
+  "alerts": {
+    "flood": "ਹੜ੍ਹ ਚੇਤਾਵਨੀ",
+    "fire": "ਅੱਗ ਐਮਰਜੈਂਸੀ",
+    "earthquake": "ਭੂਚਾਲ ਚੇਤਾਵਨੀ",
+    "cyclone": "ਚੱਕਰਵਾਤ ਚੇਤਾਵਨੀ",
+    "critical": "ਗੰਭੀਰ",
+    "high": "ਉੱਚ",
+    "medium": "ਮੱਧਮ",
+    "low": "ਘੱਟ"
+  },
+  "common": {
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+    "error": "ਇੱਕ ਗਲਤੀ ਹੋਈ",
+    "retry": "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+    "close": "ਬੰਦ ਕਰੋ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "confirm": "ਪੁਸ਼ਟੀ ਕਰੋ",
+    "success": "ਸਫਲਤਾ",
+    "mins": "ਮਿੰਟ",
+    "km": "ਕਿ.ਮੀ.",
+    "people": "ਲੋਕ"
+  }
+}

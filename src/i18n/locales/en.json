@@ -1,0 +1,121 @@
+{
+  "appName": "Raksha360",
+  "tagline": "Smart City Disaster Response System",
+  "nav": {
+    "dashboard": "Dashboard",
+    "map": "Live Map",
+    "simulation": "Simulation",
+    "dss": "Decision Support",
+    "evacuation": "Evacuation",
+    "ambulance": "Ambulance Tracking",
+    "analytics": "Analytics",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Emergency Operations Center",
+    "activeAlerts": "Active Alerts",
+    "ambulancesDeployed": "Ambulances Deployed",
+    "peopleEvacuated": "People Evacuated",
+    "responseTime": "Avg Response Time",
+    "liveAlerts": "Live Emergency Alerts",
+    "weatherConditions": "Weather Conditions",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "windSpeed": "Wind Speed",
+    "precipitation": "Precipitation",
+    "quickActions": "Quick Actions",
+    "deployAmbulance": "Deploy Ambulance",
+    "initiateEvacuation": "Initiate Evacuation",
+    "sendAlert": "Send Alert",
+    "viewMap": "View Map"
+  },
+  "map": {
+    "title": "Live Disaster Map",
+    "layers": "Map Layers",
+    "heatmap": "Risk Heatmap",
+    "ambulances": "Ambulances",
+    "evacuationZones": "Evacuation Zones",
+    "hospitals": "Hospitals",
+    "fireStations": "Fire Stations",
+    "policeStations": "Police Stations",
+    "simulate": "Run Simulation",
+    "zoomIn": "Zoom In",
+    "zoomOut": "Zoom Out"
+  },
+  "dss": {
+    "title": "AI Decision Support System",
+    "subtitle": "Powered by Gemini AI",
+    "placeholder": "Ask for disaster response recommendations...",
+    "send": "Send",
+    "suggestions": "Quick Suggestions",
+    "suggestion1": "Optimal evacuation route?",
+    "suggestion2": "Resource allocation strategy?",
+    "suggestion3": "Risk assessment for flood zones?"
+  },
+  "evacuation": {
+    "title": "Evacuation Management",
+    "activeRoutes": "Active Evacuation Routes",
+    "shelters": "Emergency Shelters",
+    "capacity": "Capacity",
+    "occupied": "Occupied",
+    "status": "Status",
+    "createRoute": "Create Route",
+    "viewDetails": "View Details"
+  },
+  "ambulance": {
+    "title": "Ambulance Fleet Tracking",
+    "totalFleet": "Total Fleet",
+    "active": "Active",
+    "available": "Available",
+    "maintenance": "Maintenance",
+    "dispatch": "Dispatch",
+    "location": "Location",
+    "eta": "ETA",
+    "patientStatus": "Patient Status"
+  },
+  "analytics": {
+    "title": "Analytics Dashboard",
+    "responseTime": "Response Time Trends",
+    "incidents": "Incident Distribution",
+    "resources": "Resource Utilization",
+    "forecast": "7-Day Forecast",
+    "export": "Export Report"
+  },
+  "settings": {
+    "title": "System Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "notifications": "Notifications",
+    "enableAlerts": "Enable Emergency Alerts",
+    "enableSound": "Enable Sound",
+    "apiConfig": "API Configuration",
+    "geminiKey": "Gemini API Key",
+    "weatherKey": "Weather API Key",
+    "mapKey": "Map API Key",
+    "save": "Save Settings"
+  },
+  "alerts": {
+    "flood": "Flood Warning",
+    "fire": "Fire Emergency",
+    "earthquake": "Earthquake Alert",
+    "cyclone": "Cyclone Warning",
+    "critical": "Critical",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "success": "Success",
+    "mins": "mins",
+    "km": "km",
+    "people": "people"
+  }
+}
